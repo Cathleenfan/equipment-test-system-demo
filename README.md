@@ -64,14 +64,14 @@ Equipment Automated Testing System
 提供設備檢測、報告查詢、設備搜尋、
 參數更新及數據分析等操作功能。
 
-![主選單](screenshots/main-menu.webp)
+![主選單](screenshots/main-menu.png)
 
 ### 2. 設備檢測結果
 
 針對五組模擬設備數據執行檢測，
 並自動產生 PASS / FAIL 結果。
 
-![設備檢測](screenshots/equipment-test.webp)
+![設備檢測](screenshots/equipment-test.png)
 
 ### 3. 檢測報告與良率統計
 
@@ -80,14 +80,14 @@ Equipment Automated Testing System
 - FAIL：2 台
 - 模擬檢測良率：60%
 
-![檢測報告](screenshots/test-report.webp)
+![檢測報告](screenshots/test-report.png)
 
 ### 4. 設備數據分析
 
 針對溫度與電壓數據計算平均值、
 最大值、最小值及達到指定門檻的數量。
 
-![數據分析](screenshots/data-analysis.webp)
+![數據分析](screenshots/data-analysis.png)
 
 
 目前為個人學習與開發專案，
